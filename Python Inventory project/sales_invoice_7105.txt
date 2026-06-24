@@ -1,0 +1,28 @@
+------------------------------------------------------------
+               SHOES HEAVEN STORE
+  Kamalpokhari, Kathmandu | Phone: 9813255710
+                UJALA KUMARI SAH
+------------------------------------------------------------
+                SALES INVOICE
+
+------------------------------------------------------------
+Customer Name: ujala
+Phone Number: +977-9876543210
+Address: akjhdf
+Date: 2026-06-23 14:17:22
+Invoice No: SALES-7105
+
+------------------------------------------------------------
+Item       Brand    Qty   Rate(Rs)     Discount   Amount(Rs)    
+------------------------------------------------------------
+ Alpha Bounce  Reebok  2     Rs.5400.00    0.0%      Rs.10800.00    
+------------------------------------------------------------
+Subtotal: Rs.10800.00
+Total Discount: Rs.0.00
+VAT (13%): Rs.1404.00
+Shipping Cost: Rs.100.00
+------------------------------------------------------------
+GRAND TOTAL: Rs.12304.00
+------------------------------------------------------------
+               Thank you for your business!
+               Visit us again for great deals!

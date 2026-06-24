@@ -1,0 +1,26 @@
+1, Air Max, Nike,561,8500.0,international
+
+2, Campus Lite, Adidas,480,6200.0,international
+
+3, Alpha Bounce, Reebok,345,5400.0, international
+
+4, Warrior 101, GoldStar,300,950.0, domestic
+
+5, Power Flex, Bata,200,1200.0, domestic
+
+6, Fusion Trek, Woodland,540,4500.0, domestic
+
+7, Wave Runner, Puma,430,7200.0, international
+
+8, Street Ride, Sparx,220,1100.0, domestic
+
+9, Trail Breaker, Action,170,1300.0, domestic
+
+10, ZoomX Invincible, Nike,3090,9800.0, international
+
+11, Loafer Light, GoldStar,180,1000.0, domestic
+
+12, Inigo 732, Caliber,200,2800.0, domestic
+
+13, Lite Racer, Adidas,280,7000.0, international
+

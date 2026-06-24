@@ -1,0 +1,27 @@
+               SHOES HEAVEN STORE
+  Kamalpokhari, Kathmandu | Phone: 9813255710
+                UJALA KUMARI SAH
+------------------------------------------------------------
+                PURCHASE INVOICE
+
+------------------------------------------------------------
+Supplier Name: gfdhg
+Phone Number: +977-9812345678
+Address: sdvgfh
+Date: 2025-08-26 07:53:36
+Invoice No: PURCH-5352
+
+------------------------------------------------------------
+Item       Brand    Qty   Rate(Rs)     Amount(Rs)    
+------------------------------------------------------------
+ Air Max    Nike    500   Rs.8500.00    Rs.4250000.00  
+ Campus Lite  Adidas  400   Rs.6200.00    Rs.2480000.00  
+ Alpha Bounce  Reebok  300   Rs.5400.00    Rs.1620000.00  
+ Fusion Trek  Woodland 500   Rs.4500.00    Rs.2250000.00  
+ Wave Runner  Puma    400   Rs.7200.00    Rs.2880000.00  
+ ZoomX Invincible  Nike    3000  Rs.9800.00    Rs.29400000.00 
+ Lite Racer  Adidas  200   Rs.7000.00    Rs.1400000.00  
+------------------------------------------------------------
+Total Amount: Rs.44280000.00
+------------------------------------------------------------
+Thank you for your business!
